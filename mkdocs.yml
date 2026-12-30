@@ -1,0 +1,10 @@
+site_name: CN2 GIA VPS Checklist
+site_description: Practical checklist for verifying China Telecom CN2 GIA (AS4809), AS9929, and CMIN2 VPS routing, pricing, and refund rules.
+site_url: https://cn2-gia-vps-checklist.readthedocs.io/
+repo_url: https://github.com/cn2giavpspingce/cn2-gia-vps-checklist
+
+theme:
+  name: readthedocs
+
+nav:
+  - 概览: index.md
